@@ -8,7 +8,7 @@ gretty = "4.0.3"
 java = "17"
 
 # Main dependencies
-jackson = "2.14.1"
+jackson = "2.18.11"
 slf4j = "1.7.25"
 logback = "1.2.3"
 jakartaServlet = "5.0.0"
